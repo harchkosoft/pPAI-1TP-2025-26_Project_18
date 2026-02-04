@@ -1,0 +1,63 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.form_container {
+  max-width: 500px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+}
+
+input,
+select,
+textarea {
+  font-family: inherit;
+  width: 99%;
+  padding: 10px 20px;
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 25px;
+  border-radius: 5px;
+  border: 2px solid #ccc;
+}
+
+input,
+select {
+  height: 44px;
+}
+
+textarea {
+  resize: none;
+}
+
+.submit_btn {
+  background: linear-gradient(90deg, #0b7e00, #00d60b);
+  background-size: 400%;
+  color: #ffffff;
+  transition: background-position 0.4s ease;
+  cursor: pointer;
+  height: 44px;
+}
+.submit_btn:hover {
+  background-position: right;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border-color: orange;
+  transition: border-color 0.5s ease;
+}
